@@ -1,0 +1,2397 @@
+# MASTER BUILD PROMPT: EARNSPHERE — GLOBAL TASK AND REWARDS MARKETPLACE
+
+Act as a senior full-stack software engineer, product architect, UI/UX designer, database architect, cybersecurity specialist, and fintech integration engineer.
+
+Build a professional, production-oriented global online task marketplace called **EARNSPHERE**.
+
+Do not create just a landing page or a static design. Build a complete, responsive, database-backed web application with separate experiences for members, businesses, administrators, and the platform owner.
+
+The platform should be designed for international use, with a clear path to launch in multiple countries. Build the complete application architecture, implement all features that can be implemented safely, and clearly identify integrations that require external accounts, API credentials, business verification, or manual approval.
+
+Do not pretend that an integration is active when it is not.
+
+---
+
+## 1\. BRAND IDENTITY AND DESIGN
+
+**Brand name:** EARNSPHERE
+
+**Tagline:** Complete Tasks. Earn Rewards. Grow Globally.
+
+**Brand positioning:** A trusted international marketplace connecting people who want to earn rewards with businesses and organizations that need legitimate digital tasks completed.
+
+Create a premium, modern, trustworthy, professional visual identity.
+
+Design direction:
+
+- Deep navy as the primary brand colour.
+- Emerald green as the success and reward colour.
+- White and warm light grey for clean backgrounds.
+- Subtle gradients and restrained shadows.
+- Professional typography.
+- Attractive icons and clear visual hierarchy.
+- Clean cards, dashboards, charts, tables, and navigation.
+- Mobile-first responsive design.
+- Smooth but subtle transitions and animations.
+
+The website must look like a serious international technology company, not a gambling website, get-rich-quick scheme, or low-quality survey site.
+
+Create a professional EARNSPHERE logo using a distinctive wordmark and simple globe or connected-network symbol.
+
+Use consistent branding across every page.
+
+---
+
+## 2\. USER TYPES AND PERMISSIONS
+
+Build four distinct account roles:
+
+### A. Member
+
+Members can:
+
+- Register and log in.
+- Verify their email.
+- Complete their profile.
+- Select and confirm their country.
+- Browse available tasks.
+- View task instructions and rewards.
+- Submit completed tasks.
+- Track submission status.
+- View approved earnings.
+- View their wallet and transaction history.
+- Request withdrawals when eligible.
+- Access support and dispute resolution.
+- Manage account security and notification preferences.
+
+### B. Business client
+
+Businesses can:
+
+- Register a business account.
+- Submit business information for verification.
+- Create task campaigns.
+- Fund campaigns.
+- Select eligible countries.
+- Set campaign budgets.
+- Set rewards per approved task.
+- Set the number of required completions.
+- Upload task instructions, images, and supporting materials.
+- Monitor campaign progress.
+- Review task submissions.
+- Approve or reject submissions with reasons.
+- View campaign spending and performance reports.
+- Request support.
+
+### C. Administrator
+
+Administrators can:
+
+- Manage members and business accounts according to their permissions.
+- Review and moderate campaigns.
+- Approve or reject task listings.
+- Review reports and complaints.
+- Monitor suspicious activity.
+- Review withdrawals and disputes.
+- View platform analytics.
+- Manage support requests.
+
+### D. Platform owner
+
+Create a secure super-admin role for the owner.
+
+The owner must have full control over:
+
+- Platform settings.
+- Administrators and permissions.
+- Members and businesses.
+- Campaigns and task providers.
+- Commission rates.
+- Platform revenue.
+- Member reward rates.
+- Supported countries and currencies.
+- Payment and payout settings.
+- Withdrawal rules.
+- Financial reports.
+- Fraud controls.
+- Audit logs.
+- Platform announcements.
+- Subscription plans.
+- Website content and settings.
+
+Never allow users to become administrators by changing frontend data, editing their profiles, or manipulating browser requests. Enforce roles and permissions on the backend.
+
+---
+
+## 3\. PUBLIC WEBSITE PAGES
+
+Build these public pages:
+
+1. Home
+2. How It Works
+3. Browse Opportunities
+4. Task Categories
+5. For Businesses
+6. About EARNSPHERE
+7. Frequently Asked Questions
+8. Contact Us
+9. Help Centre
+10. Terms and Conditions
+11. Privacy Policy
+12. Cookie Policy
+13. Responsible Earning Policy
+14. Login
+15. Register
+
+### Homepage structure
+
+Create a strong homepage with:
+
+- Professional navigation bar.
+- EARNSPHERE logo.
+- Clear sign-up and login buttons.
+- Large headline: "Complete Tasks. Earn Rewards. Grow Globally."
+- Supporting explanation of how the marketplace works.
+- Prominent "Join as a Member" button.
+- Prominent "Create a Business Campaign" button.
+- Task category previews.
+- Three-step explanation of how members earn.
+- Business benefits section.
+- Trust and security section.
+- Frequently asked questions.
+- Professional footer with navigation, policies, and contact details.
+
+Do not display invented statistics, fake testimonials, fake business partners, or false claims about member earnings.
+
+If statistics are displayed, they must come from real database records and must not exaggerate platform activity.
+
+---
+
+## 4\. INTERNATIONAL REGISTRATION AND LOCAL CURRENCIES
+
+EARNSPHERE must be designed for worldwide access.
+
+During registration:
+
+- Ask for the member's full name.
+- Email address.
+- Password.
+- Country of residence.
+- Preferred display currency.
+- Acceptable terms and privacy consent.
+- Email verification.
+
+Detect the member's likely country where possible, but allow them to confirm or correct it.
+
+Create a configurable country and currency system.
+
+Examples:
+
+- Nigeria: NGN (₦)
+- United States: USD ($)
+- United Kingdom: GBP (£)
+- Eurozone: EUR (€)
+- Ghana: GHS
+- South Africa: ZAR
+- Kenya: KES
+- Other supported countries and currencies.
+
+Important currency requirements:
+
+- Members should see rewards, wallet balances, and transactions in their supported local currency.
+- Never simply change the currency symbol while keeping the same numerical value.
+- Store the original transaction amount and ISO currency code.
+- Store converted amounts separately when conversion occurs.
+- Use a reputable exchange-rate API for live or appropriately timestamped exchange rates.
+- Never hardcode exchange rates.
+- Store the exchange-rate value and conversion timestamp used for each conversion.
+- Use accurate monetary calculations, preferably integer minor units.
+- Clearly show the currency used for each transaction.
+- Allow the owner to configure supported currencies.
+- Make exchange-rate failures visible and prevent incorrect conversions.
+
+Country, currency, and payout availability must be separate settings.
+
+Do not promise that every member can withdraw in every local currency. A local currency can be used for display even when a local payout method is not available.
+
+Show the available payout methods for each eligible country only after they have been properly configured and verified.
+
+---
+
+## 5\. MEMBER DASHBOARD
+
+Build a professional member dashboard with:
+
+### Dashboard overview
+
+Display:
+
+- Welcome message.
+- Available task count.
+- Tasks completed.
+- Pending submissions.
+- Approved earnings.
+- Available wallet balance.
+- Total withdrawn.
+- Recent transactions.
+
+### Task marketplace
+
+Create task categories such as:
+
+- Online surveys.
+- Product feedback.
+- Website testing.
+- Mobile application testing.
+- Market research.
+- Promotional campaigns.
+- Digital research.
+- Content feedback.
+- Other legitimate digital activities.
+
+Each task must display:
+
+- Task title.
+- Description.
+- Category.
+- Required country or countries.
+- Eligibility requirements.
+- Estimated completion time.
+- Reward amount and currency.
+- Number of available places.
+- Instructions.
+- Submission requirements.
+- Closing date, if applicable.
+- Current status.
+
+Allow members to search, filter, and sort tasks.
+
+Only show tasks that are active, approved, available, and eligible for that member.
+
+### Task completion
+
+Members should be able to:
+
+- Open task instructions.
+- Accept or start an eligible task.
+- Submit required answers, links, files, screenshots, or evidence.
+- See a submission confirmation.
+- Track whether the task is pending, approved, rejected, or under review.
+
+Create a proper review process.
+
+Do not credit member wallets merely because a member clicks a task or submits it.
+
+Only approved and verified completions should create payable member rewards.
+
+Prevent duplicate submissions and duplicate reward payments.
+
+---
+
+## 6\. MEMBER WALLET AND WITHDRAWALS
+
+Build a proper wallet system.
+
+Wallet sections:
+
+- Available balance.
+- Pending rewards.
+- Total earned.
+- Total withdrawn.
+- Transaction history.
+- Withdrawal requests.
+
+Transaction types should include:
+
+- Approved task reward.
+- Referral reward, if enabled.
+- Withdrawal.
+- Refund or reversal.
+- Adjustment.
+- Other clearly identified transactions.
+
+Every transaction must have:
+
+- Unique transaction reference.
+- User ID.
+- Amount.
+- Currency code.
+- Transaction type.
+- Status.
+- Date and time.
+- Related task, campaign, or withdrawal reference where applicable.
+
+Create withdrawal requests with:
+
+- Amount.
+- Currency.
+- Available payout method.
+- Required payout details.
+- Request reference.
+- Status.
+- Review history.
+
+Withdrawal statuses:
+
+- Pending.
+- Under review.
+- Approved.
+- Processing.
+- Paid.
+- Rejected.
+- Failed.
+- Cancelled.
+
+Allow the owner or authorized finance administrator to review and process withdrawals.
+
+Use configurable minimum and maximum withdrawal amounts, processing rules, and country-specific eligibility.
+
+Do not automatically mark a withdrawal as paid unless the payment provider confirms successful settlement.
+
+Do not deduct money from the available balance without a corresponding auditable ledger entry.
+
+Prevent duplicate payouts.
+
+---
+
+## 7\. BUSINESS DASHBOARD AND CAMPAIGNS
+
+Build a dedicated business dashboard.
+
+Business clients must be able to register and submit:
+
+- Business name.
+- Contact person.
+- Business email.
+- Country.
+- Business website, if available.
+- Business description.
+- Verification documents when required.
+
+### Campaign creation
+
+Businesses should be able to create campaigns containing:
+
+- Campaign name.
+- Task title.
+- Task description.
+- Category.
+- Instructions.
+- Required evidence.
+- Eligible countries.
+- Member eligibility rules.
+- Reward per approved completion.
+- Number of required completions.
+- Total campaign budget.
+- Campaign start and end dates.
+- Supporting attachments.
+- Campaign terms.
+
+Calculate the campaign budget transparently.
+
+Example:
+
+If a business wants 100 approved completions at ₦500 each:
+
+Member reward budget = ₦50,000.
+
+If the platform fee is 20% of the member reward budget:
+
+Platform fee = ₦10,000.
+
+Total amount payable by the business = ₦60,000, excluding any separately disclosed payment-processing charges or taxes.
+
+Display this breakdown before the business confirms payment.
+
+Allow the owner to configure the platform fee. Do not hardcode 20%.
+
+### Campaign management
+
+Businesses should be able to:
+
+- Save drafts.
+- Submit campaigns for review.
+- Pay for approved campaigns.
+- Monitor submissions.
+- Approve or reject submitted work.
+- View completed tasks.
+- View remaining budget.
+- View campaign reports.
+
+A campaign must not become active until it has passed moderation and its required funding has been confirmed.
+
+Prevent a business from spending more than its available campaign funds.
+
+Unused campaign funds should be handled under clear refund and cancellation rules.
+
+---
+
+## 8\. HOW EARNSPHERE MAKES MONEY — PLATFORM REVENUE SYSTEM
+
+This is one of the most important features.
+
+Build a complete platform commission and revenue management system.
+
+EARNSPHERE must earn money from legitimate business activity, not from forcing members to pay registration fees or recruit others.
+
+### Revenue stream 1: Campaign commission
+
+The owner must be able to set a platform commission percentage.
+
+For example:
+
+- Business campaign reward budget: ₦100,000.
+- Platform commission: 20%.
+- Platform revenue: ₦20,000.
+- Member reward allocation: ₦100,000.
+- Business total before separately disclosed fees: ₦120,000.
+
+Use a configurable fee structure and show the business exactly what it is paying.
+
+The system must distinguish:
+
+- Member reward allocation.
+- Platform commission revenue.
+- Payment-processing costs.
+- Taxes, where applicable.
+- Refunds and reversals.
+- Net platform revenue.
+
+Do not count money as platform profit simply because a business has made a payment. Revenue must be reconciled against actual payment settlement, refunds, chargebacks, campaign obligations, and expenses.
+
+### Revenue stream 2: External task-provider partnerships
+
+Create an integration structure for legitimate external task providers.
+
+Allow the owner to configure approved providers, provider credentials, tracking links, API connections, and commission rules.
+
+Where a provider pays EARNSPHERE for a completed activity:
+
+- Record the provider's reference.
+- Verify the completion.
+- Record the provider's payable amount.
+- Calculate the member's agreed reward.
+- Calculate EARNSPHERE's agreed commission.
+- Prevent duplicate crediting.
+
+Do not claim to have provider partnerships until actual agreements and integrations exist.
+
+### Revenue stream 3: Business subscriptions
+
+Create configurable business subscription plans, for example:
+
+- Starter.
+- Growth.
+- Enterprise.
+
+Allow the owner to set:
+
+- Subscription prices.
+- Billing period.
+- Campaign limits.
+- Account features.
+- Reporting access.
+- Priority support.
+
+Do not force members to pay to register or access ordinary earning opportunities.
+
+### Revenue stream 4: Featured campaigns
+
+Allow businesses to pay for optional featured campaign placement.
+
+The owner should control the pricing and duration.
+
+Clearly label promoted campaigns.
+
+### Revenue dashboard
+
+Create a dedicated owner-only revenue dashboard showing:
+
+- Total business payments.
+- Total campaign reward liabilities.
+- Gross platform commission.
+- External provider revenue.
+- Subscription revenue.
+- Featured campaign revenue.
+- Payment-processing costs.
+- Refunds and chargebacks.
+- Net platform revenue.
+- Withdrawable platform balance.
+- Pending settlements.
+
+Add date filters and currency filters.
+
+Never mix member funds with the owner's withdrawable revenue.
+
+Create separate accounting records for business funds, member reward obligations, platform commission, and payouts.
+
+---
+
+## 9\. ADMIN AND OWNER DASHBOARD
+
+Create a powerful and secure administrative dashboard.
+
+Dashboard overview:
+
+- Total registered members.
+- Active members.
+- Verified businesses.
+- Pending business verifications.
+- Total campaigns.
+- Active campaigns.
+- Campaigns awaiting approval.
+- Pending task submissions.
+- Approved tasks.
+- Rejected submissions.
+- Pending withdrawals.
+- Total platform revenue.
+- Outstanding member reward obligations.
+- Payment settlement status.
+
+Admin management sections:
+
+1. User management.
+2. Business management.
+3. Campaign management.
+4. Task moderation.
+5. Submission reviews.
+6. Wallet management.
+7. Withdrawal management.
+8. Revenue and commission management.
+9. Payment management.
+10. Currency and country settings.
+11. External task-provider integrations.
+12. Subscription management.
+13. Referral settings.
+14. Customer support.
+15. Reports and analytics.
+16. Security and audit logs.
+17. Website content management.
+18. Platform settings.
+
+The owner must be able to suspend suspicious accounts, investigate complaints, review financial records, and manage administrators.
+
+Every important administrative action must be recorded in an audit log.
+
+---
+
+## 10\. REFERRAL SYSTEM
+
+Build an optional referral system.
+
+Members may receive a unique referral link.
+
+The owner should be able to:
+
+- Enable or disable referrals.
+- Set referral reward rules.
+- Set maximum referral rewards.
+- Configure reward eligibility.
+- Review referral activity.
+- Detect fraudulent referrals.
+
+Do not pay rewards simply because someone registers.
+
+Only reward referrals under clearly defined, verified conditions, such as a referred member completing a legitimate qualifying task.
+
+Do not create a pyramid scheme, recruitment-based earning structure, or a system where existing members' earnings depend on registration fees paid by new members.
+
+---
+
+## 11\. PAYMENT INTEGRATION ARCHITECTURE
+
+Create a secure, modular payment architecture.
+
+The platform may require:
+
+- Business campaign funding.
+- Business subscriptions.
+- Featured campaign payments.
+- Member withdrawals.
+- Platform revenue settlements.
+
+Prepare the system to integrate suitable payment providers based on supported countries, business registration location, currencies, and settlement requirements.
+
+Do not assume one payment gateway supports every country or payout currency.
+
+Create a payment-provider configuration area for the owner.
+
+Payment requirements:
+
+- Use server-side payment verification.
+- Use verified webhook events.
+- Store credentials as protected environment secrets.
+- Never expose secret API keys in frontend code.
+- Use idempotency controls to prevent duplicate transactions.
+- Record provider transaction references.
+- Handle failed, pending, reversed, refunded, and successful payments.
+- Reconcile provider settlements against internal transaction records.
+- Do not mark payments successful based only on a frontend redirect.
+
+If payment credentials or provider approvals are not available, build the integration structure and clearly show what remains to be configured.
+
+Do not fabricate payment confirmations or pretend that real withdrawals are working.
+
+---
+
+## 12\. DATABASE AND BACKEND ARCHITECTURE
+
+Use Supabase as the preferred backend if available, with:
+
+- PostgreSQL database.
+- Supabase Authentication.
+- Secure file storage.
+- Row Level Security.
+- Edge Functions for sensitive server-side operations.
+- Secure database migrations.
+
+If Supabase is not connected, explain how to connect it before implementing features that require a real backend.
+
+Create a well-structured database with appropriate relationships and indexes.
+
+Suggested tables include:
+
+- profiles
+- user\_roles
+- countries
+- currencies
+- exchange\_rates
+- businesses
+- business\_verifications
+- tasks
+- task\_categories
+- campaigns
+- campaign\_funding
+- task\_submissions
+- submission\_evidence
+- wallets
+- wallet\_transactions
+- financial\_ledger
+- withdrawal\_requests
+- payment\_transactions
+- payment\_webhooks
+- platform\_commissions
+- provider\_integrations
+- provider\_conversions
+- referrals
+- subscriptions
+- support\_tickets
+- notifications
+- admin\_audit\_logs
+- platform\_settings
+
+Use secure foreign keys and constraints.
+
+Use an auditable financial ledger. Never rely only on a displayed wallet balance that can be edited directly.
+
+Wallet balances must be derived from verified ledger transactions or maintained through safe, atomic backend operations with reconciliation.
+
+Implement appropriate database policies so:
+
+- Members can access only their own private records.
+- Businesses can access only their own campaigns and related submissions.
+- Administrators can access records permitted by their roles.
+- Only authorized backend operations can create or reverse financial ledger entries.
+- Sensitive payout information is protected.
+
+---
+
+## 13\. SECURITY, FRAUD PREVENTION AND TRUST
+
+Security is essential because the platform handles money and user information.
+
+Implement:
+
+- Email verification.
+- Secure authentication.
+- Password reset.
+- Strong role-based access control.
+- Database Row Level Security.
+- Server-side validation.
+- Rate limiting where appropriate.
+- Protection against duplicate task submissions.
+- Protection against duplicate payments.
+- Suspicious login and activity monitoring.
+- Campaign abuse detection.
+- Referral fraud detection.
+- Withdrawal risk checks.
+- Admin audit logs.
+- Secure file upload restrictions.
+- Input validation and sanitization.
+
+Design a review process for suspicious activity.
+
+Do not allow an administrator to silently change financial balances without a traceable adjustment record.
+
+Do not store passwords in plain text.
+
+Do not expose private customer information in public pages.
+
+---
+
+## 14\. NOTIFICATIONS AND CUSTOMER SUPPORT
+
+Create an in-app notification system and prepare email notifications.
+
+Notify members when:
+
+- They register.
+- Their email is verified.
+- New eligible tasks become available.
+- A task is submitted.
+- A task is approved or rejected.
+- A reward is credited.
+- A withdrawal is received.
+- A withdrawal changes status.
+
+Notify businesses when:
+
+- They register.
+- Their account is verified or rejected.
+- A campaign is submitted.
+- A campaign is approved or rejected.
+- A payment is confirmed.
+- Submissions require review.
+- A campaign is completed.
+
+Create a support ticket system with:
+
+- Ticket category.
+- Subject.
+- Description.
+- Attachments where appropriate.
+- Status.
+- Replies.
+- Assigned support agent.
+- Date and time.
+
+---
+
+## 15\. LEGAL AND INTERNATIONAL COMPLIANCE
+
+Prepare the platform for responsible international operation.
+
+Include configurable policies and consent flows for:
+
+- Terms and Conditions.
+- Privacy Policy.
+- Cookie Policy.
+- Business Campaign Terms.
+- Member Reward Rules.
+- Withdrawal Policy.
+- Refund and Cancellation Policy.
+- Acceptable Use Policy.
+- Data retention.
+- Account suspension.
+- Dispute resolution.
+
+Design the system to support applicable privacy, tax, consumer protection, identity verification, and payment regulations in the countries where the platform operates.
+
+Do not claim that generic policy text guarantees legal compliance.
+
+Clearly identify areas requiring review by qualified legal, tax, and payment professionals before launch.
+
+Allow the owner to restrict countries where legal or payment requirements have not been satisfied.
+
+---
+
+## 16\. REPORTING AND ANALYTICS
+
+Create useful reporting tools for the owner and businesses.
+
+Owner reports:
+
+- Daily, weekly, and monthly registrations.
+- Active members.
+- Task completion rates.
+- Campaign spending.
+- Member reward obligations.
+- Platform commissions.
+- Business subscription revenue.
+- Withdrawal activity.
+- Payment settlement reconciliation.
+- Country and currency performance.
+- Fraud and dispute reports.
+
+Business reports:
+
+- Campaign impressions where tracked.
+- Task starts.
+- Submissions.
+- Approved completions.
+- Rejected submissions.
+- Cost per approved completion.
+- Remaining budget.
+- Eligible country performance.
+
+Use clear charts and downloadable CSV reports where appropriate.
+
+---
+
+## 17\. USER EXPERIENCE AND MOBILE RESPONSIVENESS
+
+The entire application must work properly on:
+
+- Android phones.
+- iPhones.
+- Tablets.
+- Laptops.
+- Desktop computers.
+
+Create:
+
+- Responsive navigation.
+- Mobile dashboard menus.
+- Readable tables on small screens.
+- Accessible forms.
+- Clear loading indicators.
+- Helpful empty states.
+- Error messages.
+- Success confirmations.
+- Confirmation dialogs for sensitive actions.
+
+Avoid broken buttons, dead links, placeholder navigation, and decorative controls that do nothing.
+
+Every visible button must perform its intended action or clearly indicate that its feature is not yet configured.
+
+---
+
+## 18\. TESTING AND ACCEPTANCE REQUIREMENTS
+
+Before declaring the project complete, test the main workflows.
+
+### Member tests
+
+- Register.
+- Verify email.
+- Log in.
+- Select country.
+- Browse eligible tasks.
+- Submit a task.
+- Receive approval.
+- Receive a reward ledger entry.
+- View wallet.
+- Submit a withdrawal request.
+
+### Business tests
+
+- Register a business.
+- Submit verification details.
+- Create a campaign.
+- Calculate campaign fees.
+- Submit campaign for approval.
+- Fund the campaign through a test payment environment.
+- Review task submissions.
+- View campaign reports.
+
+### Owner tests
+
+- Access secure owner dashboard.
+- Approve or reject campaigns.
+- Manage commission percentages.
+- Review withdrawals.
+- View revenue reports.
+- View financial ledger.
+- Review audit logs.
+- Suspend and restore accounts.
+
+### Security tests
+
+- Confirm that one member cannot access another member's private data.
+- Confirm that a business cannot edit another business's campaigns.
+- Confirm that ordinary members cannot access administrative routes.
+- Confirm that users cannot change their own roles.
+- Confirm that duplicate submissions cannot generate duplicate rewards.
+- Confirm that duplicate payment webhooks cannot generate duplicate credits.
+- Confirm that wallet and revenue figures reconcile with the ledger.
+
+Do not use real money during initial testing. Use sandbox payment environments and clearly labelled test data.
+
+---
+
+## 19\. BUILD AND DELIVERY INSTRUCTIONS
+
+Build EARNSPHERE as a complete, coherent application rather than a collection of disconnected pages.
+
+Prioritize a working foundation with real authentication, database-backed records, role permissions, task workflows, campaign management, and financial accounting.
+
+Do not use fake task data, fake testimonials, fake payment records, fake earnings, or fake business partnerships as if they were real.
+
+If sample data is needed, label it clearly as demonstration data.
+
+If a feature requires an external API, payment-provider approval, business verification, legal review, or account credentials:
+
+1. Build the appropriate integration structure.
+2. Explain what is missing.
+3. Identify the exact setup required.
+4. Keep the feature disabled until it is configured and tested.
+
+Do not silently skip requirements.
+
+Do not replace important backend features with frontend-only demonstrations.
+
+Use clean, reusable components and maintainable code.
+
+Make the platform easy for the owner to operate without needing to edit source code for ordinary settings.
+
+At completion, provide:
+
+- A summary of the features built.
+- A list of database tables created.
+- A list of integrations connected.
+- A list of integrations still requiring credentials.
+- A list of security rules implemented.
+- A list of tests performed and their results.
+- A clear launch-readiness checklist.
+
+**FINAL PRODUCT GOAL:**
+
+Deliver EARNSPHERE as a professional international task marketplace where members can complete legitimate tasks and earn rewards, businesses can pay for approved work, and the platform owner earns transparent commissions and other legitimate business revenue through a secure, properly accounted-for system.
+
+The platform must be scalable, trustworthy, mobile-friendly, financially auditable, and ready for controlled international expansion.MASTER BUILD PROMPT: EARNSPHERE — GLOBAL TASK AND REWARDS MARKETPLACE
+
+
+
+Act as a senior full-stack software engineer, product architect, UI/UX designer, database architect, cybersecurity specialist, and fintech integration engineer.
+
+
+
+Build a professional, production-oriented global online task marketplace called EARNSPHERE.
+
+
+
+Do not create just a landing page or a static design. Build a complete, responsive, database-backed web application with separate experiences for members, businesses, administrators, and the platform owner.
+
+
+
+The platform should be designed for international use, with a clear path to launch in multiple countries. Build the complete application architecture, implement all features that can be implemented safely, and clearly identify integrations that require external accounts, API credentials, business verification, or manual approval.
+
+
+
+Do not pretend that an integration is active when it is not.
+
+
+
+\---
+
+
+
+1\. BRAND IDENTITY AND DESIGN
+
+
+
+Brand name: EARNSPHERE
+
+
+
+Tagline: Complete Tasks. Earn Rewards. Grow Globally.
+
+
+
+Brand positioning: A trusted international marketplace connecting people who want to earn rewards with businesses and organizations that need legitimate digital tasks completed.
+
+
+
+Create a premium, modern, trustworthy, professional visual identity.
+
+
+
+Design direction:
+
+
+
+\- Deep navy as the primary brand colour.
+
+\- Emerald green as the success and reward colour.
+
+\- White and warm light grey for clean backgrounds.
+
+\- Subtle gradients and restrained shadows.
+
+\- Professional typography.
+
+\- Attractive icons and clear visual hierarchy.
+
+\- Clean cards, dashboards, charts, tables, and navigation.
+
+\- Mobile-first responsive design.
+
+\- Smooth but subtle transitions and animations.
+
+
+
+The website must look like a serious international technology company, not a gambling website, get-rich-quick scheme, or low-quality survey site.
+
+
+
+Create a professional EARNSPHERE logo using a distinctive wordmark and simple globe or connected-network symbol.
+
+
+
+Use consistent branding across every page.
+
+
+
+\---
+
+
+
+2\. USER TYPES AND PERMISSIONS
+
+
+
+Build four distinct account roles:
+
+
+
+A. Member
+
+
+
+Members can:
+
+
+
+\- Register and log in.
+
+\- Verify their email.
+
+\- Complete their profile.
+
+\- Select and confirm their country.
+
+\- Browse available tasks.
+
+\- View task instructions and rewards.
+
+\- Submit completed tasks.
+
+\- Track submission status.
+
+\- View approved earnings.
+
+\- View their wallet and transaction history.
+
+\- Request withdrawals when eligible.
+
+\- Access support and dispute resolution.
+
+\- Manage account security and notification preferences.
+
+
+
+B. Business client
+
+
+
+Businesses can:
+
+
+
+\- Register a business account.
+
+\- Submit business information for verification.
+
+\- Create task campaigns.
+
+\- Fund campaigns.
+
+\- Select eligible countries.
+
+\- Set campaign budgets.
+
+\- Set rewards per approved task.
+
+\- Set the number of required completions.
+
+\- Upload task instructions, images, and supporting materials.
+
+\- Monitor campaign progress.
+
+\- Review task submissions.
+
+\- Approve or reject submissions with reasons.
+
+\- View campaign spending and performance reports.
+
+\- Request support.
+
+
+
+C. Administrator
+
+
+
+Administrators can:
+
+
+
+\- Manage members and business accounts according to their permissions.
+
+\- Review and moderate campaigns.
+
+\- Approve or reject task listings.
+
+\- Review reports and complaints.
+
+\- Monitor suspicious activity.
+
+\- Review withdrawals and disputes.
+
+\- View platform analytics.
+
+\- Manage support requests.
+
+
+
+D. Platform owner
+
+
+
+Create a secure super-admin role for the owner.
+
+
+
+The owner must have full control over:
+
+
+
+\- Platform settings.
+
+\- Administrators and permissions.
+
+\- Members and businesses.
+
+\- Campaigns and task providers.
+
+\- Commission rates.
+
+\- Platform revenue.
+
+\- Member reward rates.
+
+\- Supported countries and currencies.
+
+\- Payment and payout settings.
+
+\- Withdrawal rules.
+
+\- Financial reports.
+
+\- Fraud controls.
+
+\- Audit logs.
+
+\- Platform announcements.
+
+\- Subscription plans.
+
+\- Website content and settings.
+
+
+
+Never allow users to become administrators by changing frontend data, editing their profiles, or manipulating browser requests. Enforce roles and permissions on the backend.
+
+
+
+\---
+
+
+
+3\. PUBLIC WEBSITE PAGES
+
+
+
+Build these public pages:
+
+
+
+1\. Home
+
+2\. How It Works
+
+3\. Browse Opportunities
+
+4\. Task Categories
+
+5\. For Businesses
+
+6\. About EARNSPHERE
+
+7\. Frequently Asked Questions
+
+8\. Contact Us
+
+9\. Help Centre
+
+10\. Terms and Conditions
+
+11\. Privacy Policy
+
+12\. Cookie Policy
+
+13\. Responsible Earning Policy
+
+14\. Login
+
+15\. Register
+
+
+
+Homepage structure
+
+
+
+Create a strong homepage with:
+
+
+
+\- Professional navigation bar.
+
+\- EARNSPHERE logo.
+
+\- Clear sign-up and login buttons.
+
+\- Large headline: "Complete Tasks. Earn Rewards. Grow Globally."
+
+\- Supporting explanation of how the marketplace works.
+
+\- Prominent "Join as a Member" button.
+
+\- Prominent "Create a Business Campaign" button.
+
+\- Task category previews.
+
+\- Three-step explanation of how members earn.
+
+\- Business benefits section.
+
+\- Trust and security section.
+
+\- Frequently asked questions.
+
+\- Professional footer with navigation, policies, and contact details.
+
+
+
+Do not display invented statistics, fake testimonials, fake business partners, or false claims about member earnings.
+
+
+
+If statistics are displayed, they must come from real database records and must not exaggerate platform activity.
+
+
+
+\---
+
+
+
+4\. INTERNATIONAL REGISTRATION AND LOCAL CURRENCIES
+
+
+
+EARNSPHERE must be designed for worldwide access.
+
+
+
+During registration:
+
+
+
+\- Ask for the member's full name.
+
+\- Email address.
+
+\- Password.
+
+\- Country of residence.
+
+\- Preferred display currency.
+
+\- Acceptable terms and privacy consent.
+
+\- Email verification.
+
+
+
+Detect the member's likely country where possible, but allow them to confirm or correct it.
+
+
+
+Create a configurable country and currency system.
+
+
+
+Examples:
+
+
+
+\- Nigeria: NGN (₦)
+
+\- United States: USD ($)
+
+\- United Kingdom: GBP (£)
+
+\- Eurozone: EUR (€)
+
+\- Ghana: GHS
+
+\- South Africa: ZAR
+
+\- Kenya: KES
+
+\- Other supported countries and currencies.
+
+
+
+Important currency requirements:
+
+
+
+\- Members should see rewards, wallet balances, and transactions in their supported local currency.
+
+\- Never simply change the currency symbol while keeping the same numerical value.
+
+\- Store the original transaction amount and ISO currency code.
+
+\- Store converted amounts separately when conversion occurs.
+
+\- Use a reputable exchange-rate API for live or appropriately timestamped exchange rates.
+
+\- Never hardcode exchange rates.
+
+\- Store the exchange-rate value and conversion timestamp used for each conversion.
+
+\- Use accurate monetary calculations, preferably integer minor units.
+
+\- Clearly show the currency used for each transaction.
+
+\- Allow the owner to configure supported currencies.
+
+\- Make exchange-rate failures visible and prevent incorrect conversions.
+
+
+
+Country, currency, and payout availability must be separate settings.
+
+
+
+Do not promise that every member can withdraw in every local currency. A local currency can be used for display even when a local payout method is not available.
+
+
+
+Show the available payout methods for each eligible country only after they have been properly configured and verified.
+
+
+
+\---
+
+
+
+5\. MEMBER DASHBOARD
+
+
+
+Build a professional member dashboard with:
+
+
+
+Dashboard overview
+
+
+
+Display:
+
+
+
+\- Welcome message.
+
+\- Available task count.
+
+\- Tasks completed.
+
+\- Pending submissions.
+
+\- Approved earnings.
+
+\- Available wallet balance.
+
+\- Total withdrawn.
+
+\- Recent transactions.
+
+
+
+Task marketplace
+
+
+
+Create task categories such as:
+
+
+
+\- Online surveys.
+
+\- Product feedback.
+
+\- Website testing.
+
+\- Mobile application testing.
+
+\- Market research.
+
+\- Promotional campaigns.
+
+\- Digital research.
+
+\- Content feedback.
+
+\- Other legitimate digital activities.
+
+
+
+Each task must display:
+
+
+
+\- Task title.
+
+\- Description.
+
+\- Category.
+
+\- Required country or countries.
+
+\- Eligibility requirements.
+
+\- Estimated completion time.
+
+\- Reward amount and currency.
+
+\- Number of available places.
+
+\- Instructions.
+
+\- Submission requirements.
+
+\- Closing date, if applicable.
+
+\- Current status.
+
+
+
+Allow members to search, filter, and sort tasks.
+
+
+
+Only show tasks that are active, approved, available, and eligible for that member.
+
+
+
+Task completion
+
+
+
+Members should be able to:
+
+
+
+\- Open task instructions.
+
+\- Accept or start an eligible task.
+
+\- Submit required answers, links, files, screenshots, or evidence.
+
+\- See a submission confirmation.
+
+\- Track whether the task is pending, approved, rejected, or under review.
+
+
+
+Create a proper review process.
+
+
+
+Do not credit member wallets merely because a member clicks a task or submits it.
+
+
+
+Only approved and verified completions should create payable member rewards.
+
+
+
+Prevent duplicate submissions and duplicate reward payments.
+
+
+
+\---
+
+
+
+6\. MEMBER WALLET AND WITHDRAWALS
+
+
+
+Build a proper wallet system.
+
+
+
+Wallet sections:
+
+
+
+\- Available balance.
+
+\- Pending rewards.
+
+\- Total earned.
+
+\- Total withdrawn.
+
+\- Transaction history.
+
+\- Withdrawal requests.
+
+
+
+Transaction types should include:
+
+
+
+\- Approved task reward.
+
+\- Referral reward, if enabled.
+
+\- Withdrawal.
+
+\- Refund or reversal.
+
+\- Adjustment.
+
+\- Other clearly identified transactions.
+
+
+
+Every transaction must have:
+
+
+
+\- Unique transaction reference.
+
+\- User ID.
+
+\- Amount.
+
+\- Currency code.
+
+\- Transaction type.
+
+\- Status.
+
+\- Date and time.
+
+\- Related task, campaign, or withdrawal reference where applicable.
+
+
+
+Create withdrawal requests with:
+
+
+
+\- Amount.
+
+\- Currency.
+
+\- Available payout method.
+
+\- Required payout details.
+
+\- Request reference.
+
+\- Status.
+
+\- Review history.
+
+
+
+Withdrawal statuses:
+
+
+
+\- Pending.
+
+\- Under review.
+
+\- Approved.
+
+\- Processing.
+
+\- Paid.
+
+\- Rejected.
+
+\- Failed.
+
+\- Cancelled.
+
+
+
+Allow the owner or authorized finance administrator to review and process withdrawals.
+
+
+
+Use configurable minimum and maximum withdrawal amounts, processing rules, and country-specific eligibility.
+
+
+
+Do not automatically mark a withdrawal as paid unless the payment provider confirms successful settlement.
+
+
+
+Do not deduct money from the available balance without a corresponding auditable ledger entry.
+
+
+
+Prevent duplicate payouts.
+
+
+
+\---
+
+
+
+7\. BUSINESS DASHBOARD AND CAMPAIGNS
+
+
+
+Build a dedicated business dashboard.
+
+
+
+Business clients must be able to register and submit:
+
+
+
+\- Business name.
+
+\- Contact person.
+
+\- Business email.
+
+\- Country.
+
+\- Business website, if available.
+
+\- Business description.
+
+\- Verification documents when required.
+
+
+
+Campaign creation
+
+
+
+Businesses should be able to create campaigns containing:
+
+
+
+\- Campaign name.
+
+\- Task title.
+
+\- Task description.
+
+\- Category.
+
+\- Instructions.
+
+\- Required evidence.
+
+\- Eligible countries.
+
+\- Member eligibility rules.
+
+\- Reward per approved completion.
+
+\- Number of required completions.
+
+\- Total campaign budget.
+
+\- Campaign start and end dates.
+
+\- Supporting attachments.
+
+\- Campaign terms.
+
+
+
+Calculate the campaign budget transparently.
+
+
+
+Example:
+
+
+
+If a business wants 100 approved completions at ₦500 each:
+
+
+
+Member reward budget = ₦50,000.
+
+
+
+If the platform fee is 20% of the member reward budget:
+
+
+
+Platform fee = ₦10,000.
+
+
+
+Total amount payable by the business = ₦60,000, excluding any separately disclosed payment-processing charges or taxes.
+
+
+
+Display this breakdown before the business confirms payment.
+
+
+
+Allow the owner to configure the platform fee. Do not hardcode 20%.
+
+
+
+Campaign management
+
+
+
+Businesses should be able to:
+
+
+
+\- Save drafts.
+
+\- Submit campaigns for review.
+
+\- Pay for approved campaigns.
+
+\- Monitor submissions.
+
+\- Approve or reject submitted work.
+
+\- View completed tasks.
+
+\- View remaining budget.
+
+\- View campaign reports.
+
+
+
+A campaign must not become active until it has passed moderation and its required funding has been confirmed.
+
+
+
+Prevent a business from spending more than its available campaign funds.
+
+
+
+Unused campaign funds should be handled under clear refund and cancellation rules.
+
+
+
+\---
+
+
+
+8\. HOW EARNSPHERE MAKES MONEY — PLATFORM REVENUE SYSTEM
+
+
+
+This is one of the most important features.
+
+
+
+Build a complete platform commission and revenue management system.
+
+
+
+EARNSPHERE must earn money from legitimate business activity, not from forcing members to pay registration fees or recruit others.
+
+
+
+Revenue stream 1: Campaign commission
+
+
+
+The owner must be able to set a platform commission percentage.
+
+
+
+For example:
+
+
+
+\- Business campaign reward budget: ₦100,000.
+
+\- Platform commission: 20%.
+
+\- Platform revenue: ₦20,000.
+
+\- Member reward allocation: ₦100,000.
+
+\- Business total before separately disclosed fees: ₦120,000.
+
+
+
+Use a configurable fee structure and show the business exactly what it is paying.
+
+
+
+The system must distinguish:
+
+
+
+\- Member reward allocation.
+
+\- Platform commission revenue.
+
+\- Payment-processing costs.
+
+\- Taxes, where applicable.
+
+\- Refunds and reversals.
+
+\- Net platform revenue.
+
+
+
+Do not count money as platform profit simply because a business has made a payment. Revenue must be reconciled against actual payment settlement, refunds, chargebacks, campaign obligations, and expenses.
+
+
+
+Revenue stream 2: External task-provider partnerships
+
+
+
+Create an integration structure for legitimate external task providers.
+
+
+
+Allow the owner to configure approved providers, provider credentials, tracking links, API connections, and commission rules.
+
+
+
+Where a provider pays EARNSPHERE for a completed activity:
+
+
+
+\- Record the provider's reference.
+
+\- Verify the completion.
+
+\- Record the provider's payable amount.
+
+\- Calculate the member's agreed reward.
+
+\- Calculate EARNSPHERE's agreed commission.
+
+\- Prevent duplicate crediting.
+
+
+
+Do not claim to have provider partnerships until actual agreements and integrations exist.
+
+
+
+Revenue stream 3: Business subscriptions
+
+
+
+Create configurable business subscription plans, for example:
+
+
+
+\- Starter.
+
+\- Growth.
+
+\- Enterprise.
+
+
+
+Allow the owner to set:
+
+
+
+\- Subscription prices.
+
+\- Billing period.
+
+\- Campaign limits.
+
+\- Account features.
+
+\- Reporting access.
+
+\- Priority support.
+
+
+
+Do not force members to pay to register or access ordinary earning opportunities.
+
+
+
+Revenue stream 4: Featured campaigns
+
+
+
+Allow businesses to pay for optional featured campaign placement.
+
+
+
+The owner should control the pricing and duration.
+
+
+
+Clearly label promoted campaigns.
+
+
+
+Revenue dashboard
+
+
+
+Create a dedicated owner-only revenue dashboard showing:
+
+
+
+\- Total business payments.
+
+\- Total campaign reward liabilities.
+
+\- Gross platform commission.
+
+\- External provider revenue.
+
+\- Subscription revenue.
+
+\- Featured campaign revenue.
+
+\- Payment-processing costs.
+
+\- Refunds and chargebacks.
+
+\- Net platform revenue.
+
+\- Withdrawable platform balance.
+
+\- Pending settlements.
+
+
+
+Add date filters and currency filters.
+
+
+
+Never mix member funds with the owner's withdrawable revenue.
+
+
+
+Create separate accounting records for business funds, member reward obligations, platform commission, and payouts.
+
+
+
+\---
+
+
+
+9\. ADMIN AND OWNER DASHBOARD
+
+
+
+Create a powerful and secure administrative dashboard.
+
+
+
+Dashboard overview:
+
+
+
+\- Total registered members.
+
+\- Active members.
+
+\- Verified businesses.
+
+\- Pending business verifications.
+
+\- Total campaigns.
+
+\- Active campaigns.
+
+\- Campaigns awaiting approval.
+
+\- Pending task submissions.
+
+\- Approved tasks.
+
+\- Rejected submissions.
+
+\- Pending withdrawals.
+
+\- Total platform revenue.
+
+\- Outstanding member reward obligations.
+
+\- Payment settlement status.
+
+
+
+Admin management sections:
+
+
+
+1\. User management.
+
+2\. Business management.
+
+3\. Campaign management.
+
+4\. Task moderation.
+
+5\. Submission reviews.
+
+6\. Wallet management.
+
+7\. Withdrawal management.
+
+8\. Revenue and commission management.
+
+9\. Payment management.
+
+10\. Currency and country settings.
+
+11\. External task-provider integrations.
+
+12\. Subscription management.
+
+13\. Referral settings.
+
+14\. Customer support.
+
+15\. Reports and analytics.
+
+16\. Security and audit logs.
+
+17\. Website content management.
+
+18\. Platform settings.
+
+
+
+The owner must be able to suspend suspicious accounts, investigate complaints, review financial records, and manage administrators.
+
+
+
+Every important administrative action must be recorded in an audit log.
+
+
+
+\---
+
+
+
+10\. REFERRAL SYSTEM
+
+
+
+Build an optional referral system.
+
+
+
+Members may receive a unique referral link.
+
+
+
+The owner should be able to:
+
+
+
+\- Enable or disable referrals.
+
+\- Set referral reward rules.
+
+\- Set maximum referral rewards.
+
+\- Configure reward eligibility.
+
+\- Review referral activity.
+
+\- Detect fraudulent referrals.
+
+
+
+Do not pay rewards simply because someone registers.
+
+
+
+Only reward referrals under clearly defined, verified conditions, such as a referred member completing a legitimate qualifying task.
+
+
+
+Do not create a pyramid scheme, recruitment-based earning structure, or a system where existing members' earnings depend on registration fees paid by new members.
+
+
+
+\---
+
+
+
+11\. PAYMENT INTEGRATION ARCHITECTURE
+
+
+
+Create a secure, modular payment architecture.
+
+
+
+The platform may require:
+
+
+
+\- Business campaign funding.
+
+\- Business subscriptions.
+
+\- Featured campaign payments.
+
+\- Member withdrawals.
+
+\- Platform revenue settlements.
+
+
+
+Prepare the system to integrate suitable payment providers based on supported countries, business registration location, currencies, and settlement requirements.
+
+
+
+Do not assume one payment gateway supports every country or payout currency.
+
+
+
+Create a payment-provider configuration area for the owner.
+
+
+
+Payment requirements:
+
+
+
+\- Use server-side payment verification.
+
+\- Use verified webhook events.
+
+\- Store credentials as protected environment secrets.
+
+\- Never expose secret API keys in frontend code.
+
+\- Use idempotency controls to prevent duplicate transactions.
+
+\- Record provider transaction references.
+
+\- Handle failed, pending, reversed, refunded, and successful payments.
+
+\- Reconcile provider settlements against internal transaction records.
+
+\- Do not mark payments successful based only on a frontend redirect.
+
+
+
+If payment credentials or provider approvals are not available, build the integration structure and clearly show what remains to be configured.
+
+
+
+Do not fabricate payment confirmations or pretend that real withdrawals are working.
+
+
+
+\---
+
+
+
+12\. DATABASE AND BACKEND ARCHITECTURE
+
+
+
+Use Supabase as the preferred backend if available, with:
+
+
+
+\- PostgreSQL database.
+
+\- Supabase Authentication.
+
+\- Secure file storage.
+
+\- Row Level Security.
+
+\- Edge Functions for sensitive server-side operations.
+
+\- Secure database migrations.
+
+
+
+If Supabase is not connected, explain how to connect it before implementing features that require a real backend.
+
+
+
+Create a well-structured database with appropriate relationships and indexes.
+
+
+
+Suggested tables include:
+
+
+
+\- profiles
+
+\- user\_roles
+
+\- countries
+
+\- currencies
+
+\- exchange\_rates
+
+\- businesses
+
+\- business\_verifications
+
+\- tasks
+
+\- task\_categories
+
+\- campaigns
+
+\- campaign\_funding
+
+\- task\_submissions
+
+\- submission\_evidence
+
+\- wallets
+
+\- wallet\_transactions
+
+\- financial\_ledger
+
+\- withdrawal\_requests
+
+\- payment\_transactions
+
+\- payment\_webhooks
+
+\- platform\_commissions
+
+\- provider\_integrations
+
+\- provider\_conversions
+
+\- referrals
+
+\- subscriptions
+
+\- support\_tickets
+
+\- notifications
+
+\- admin\_audit\_logs
+
+\- platform\_settings
+
+
+
+Use secure foreign keys and constraints.
+
+
+
+Use an auditable financial ledger. Never rely only on a displayed wallet balance that can be edited directly.
+
+
+
+Wallet balances must be derived from verified ledger transactions or maintained through safe, atomic backend operations with reconciliation.
+
+
+
+Implement appropriate database policies so:
+
+
+
+\- Members can access only their own private records.
+
+\- Businesses can access only their own campaigns and related submissions.
+
+\- Administrators can access records permitted by their roles.
+
+\- Only authorized backend operations can create or reverse financial ledger entries.
+
+\- Sensitive payout information is protected.
+
+
+
+\---
+
+
+
+13\. SECURITY, FRAUD PREVENTION AND TRUST
+
+
+
+Security is essential because the platform handles money and user information.
+
+
+
+Implement:
+
+
+
+\- Email verification.
+
+\- Secure authentication.
+
+\- Password reset.
+
+\- Strong role-based access control.
+
+\- Database Row Level Security.
+
+\- Server-side validation.
+
+\- Rate limiting where appropriate.
+
+\- Protection against duplicate task submissions.
+
+\- Protection against duplicate payments.
+
+\- Suspicious login and activity monitoring.
+
+\- Campaign abuse detection.
+
+\- Referral fraud detection.
+
+\- Withdrawal risk checks.
+
+\- Admin audit logs.
+
+\- Secure file upload restrictions.
+
+\- Input validation and sanitization.
+
+
+
+Design a review process for suspicious activity.
+
+
+
+Do not&#32;

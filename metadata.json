@@ -1,0 +1,8 @@
+{
+  "name": "Remix EARNSPHERE",
+  "description": "Global task and rewards marketplace connecting members and verified businesses worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
